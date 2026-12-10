@@ -115,7 +115,7 @@ A minimal SGE job script looks like:
 module load <your_software>
 your_command --input data/ --output results/
 ```
-## More info for getting started
+## Training and support
 ### ARC HPCs
 Full ARC documentation including array jobs, GPU requests, and interactive sessions: [rc.ucl.ac.uk/docs/](https://www.rc.ucl.ac.uk/docs/)
 
