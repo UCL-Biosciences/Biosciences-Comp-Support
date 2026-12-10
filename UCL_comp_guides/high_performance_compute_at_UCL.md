@@ -119,7 +119,7 @@ your_command --input data/ --output results/
 ### ARC HPCs
 Full ARC documentation including array jobs, GPU requests, and interactive sessions: [rc.ucl.ac.uk/docs/](https://www.rc.ucl.ac.uk/docs/)
 
-> **If you are new to HPC**, ARC run regular introductory training — see the [ARC training pages](https://www.ucl.ac.uk/advanced-research-computing/education/training) before trying to figure things out from scratch.
+ARC also runs regular introductory training — see the [ARC training pages](https://www.ucl.ac.uk/advanced-research-computing/education/training) for the full schedule. The well-reviewed intro to HPC is [here](https://moodle.ucl.ac.uk/enrol/index.php?id=33216).
 
 ### CS HPC
 Full getting started info is available through the CS cluster [website](https://hpc.cs.ucl.ac.uk/index.html). You will need an account to receive the site login details before accessing that material. The CS cluster staff also provide regular inductions and training.
