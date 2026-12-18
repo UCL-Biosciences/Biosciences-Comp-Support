@@ -64,7 +64,7 @@ UCL has two main HPC platforms available to Biosciences researchers: systems man
 
 ## Getting access
 
-**CS HPC cluster** — see [hpc.cs.ucl.ac.uk](https://hpc.cs.ucl.ac.uk/) for access procedures. Fill in [this form](https://hpc.cs.ucl.ac.uk/account-form/index.html) to request an account, which is generally confirmed within a few working days. Access eligibility is generally assessed at the Principal Investigator (PI) level, and we are always happy to discuss individual requirements. We also welcome external collaborators working with our supported research groups and laboratories.
+**CS HPC cluster** — see [hpc.cs.ucl.ac.uk](https://hpc.cs.ucl.ac.uk/) for access procedures. Fill in [this form](https://hpc.cs.ucl.ac.uk/account-form/index.html) to request an account, which is generally confirmed within a few working days. Access eligibility is generally assessed at the Principal Investigator (PI) level, and CS HPC team are always happy to discuss individual requirements. External collaborators working with our supported research groups and laboratories are also always invited.
 
 **Myriad and Kathleen** — request an account via the [ARC self-service portal](https://www.rc.ucl.ac.uk/docs/Account_Services/). You will need a UCL userid. Access is usually granted within a few working days. No cost for standard use.
 
@@ -84,14 +84,14 @@ When you SSH into an HPC system, you land on a **login node** — a shared machi
 
 ### GPUs
 #### GPUs on CS Cluster
-The CS cluster offers a diverse and continuously expanding range of GPUs, designed to accommodate the computational demands and GPU memory (VRAM) requirements of researchers. The CS Cluster offers generous maximum wallclock limits for GPU jobs, while ensuring fair access across our users. GPU resources can be requested directly through job scripts, as demonstrated in our [documentation](https://hpc.cs.ucl.ac.uk/gpus/index.html).
+The CS cluster offers a diverse and continuously expanding range of GPUs, designed to accommodate the computational demands and GPU memory (VRAM) requirements of researchers. The CS Cluster offers generous maximum wallclock limits for GPU jobs, while ensuring fair access across our users. GPU resources can be requested directly through job scripts, as demonstrated in the [documentation](https://hpc.cs.ucl.ac.uk/gpus/index.html).
 
 #### GPUs on Myriad
 GPUs are available on myriad. To submit a job requesting GPUs, see [here](https://www.rc.ucl.ac.uk/docs/Example_Jobscripts/#gpu-job-script-example).
 
 ### The basic workflow - CS Cluster
 
-Currently, the CS Cluster uses **SGE (Sun Grid Engine)**. If you have used SLURM elsewhere, the concepts are the same but the syntax differs. We plan our migrating to SLURM in early 2027.
+Currently, the CS Cluster uses **SGE (Sun Grid Engine)**. If you have used SLURM elsewhere, the concepts are the same but the syntax differs. CS Cluster in early 2027 will be releasing a new and modernised version, which includes a SLURM migration.
 
 1. SSH to the login node
 2. On the CS Cluster your data is already mounted, so no further staging action is required.
@@ -156,7 +156,7 @@ Full documentation including parallel CPU jobs, GPU jobs, and interactive sessio
 ---
 
 ## Storage on HPC - CS Cluster
-CS cluster storage is described at [hpc.cs.ucl.ac.uk](https://hpc.cs.ucl.ac.uk/). On the CS Cluster, we offer generous project storage space where researchers can store their data. Importantly, once your data is in a project storage space it's conveniently available across all log-in and compute nodes.
+CS cluster storage is described at [hpc.cs.ucl.ac.uk](https://hpc.cs.ucl.ac.uk/). The CS cluster offers generous project storage space where researchers can store their data. Importantly, once your data is in a project storage space it's conveniently available across all log-in and compute nodes.
 
 | Type | Purpose | Backed up | Purged |
 |---|---|---|---|
@@ -166,7 +166,7 @@ CS cluster storage is described at [hpc.cs.ucl.ac.uk](https://hpc.cs.ucl.ac.uk/)
 
 ### Moving data to the CS Cluster
 
-We offer data transfer through multiple tools to suit the various use cases of our users (below).
+CS cluster offers data transfer through multiple tools to suit the various use cases of users (below).
 
 - scp
 - Filezilla
@@ -176,7 +176,7 @@ We offer data transfer through multiple tools to suit the various use cases of o
 - Aspera CLI
 - Globus Connect Personal
 
-We also have specialised data transfer nodes available to facilitate fast transfers.
+There are also specialised data transfer nodes to facilitate fast transfers.
 
 ## Storage on HPC - Myriad
 
@@ -221,7 +221,7 @@ LD_LIBRARY_PATH=/share/apps/python3.10.0-sharedplus/lib:$LD_LIBRARY_PATH
 ### CS Cluster - Setting up Python environments with venv
 We recommend using Python's built-in venv functionality to create lightweight, isolated environments for your projects. These environments are straightforward to manage and help minimise unnecessary overhead on shared HPC infrastructure.
 
-Alternative environment managers, such as Conda, can introduce additional challenges in an HPC environment, particularly due to their storage requirements, large numbers of small files, and filesystem metadata operations. When used extensively across many users, these can place additional pressure on shared storage systems and affect overall performance.
+Alternative environment managers, such as Conda, can introduce additional challenges in an HPC environment, particularly due to their storage requirements, large numbers of small files, and filesystem metadata operations. When used extensively across many users, these can place additional pressure on shared storage systems and affect overall performance for end users.
 
 #### Setting up a venv
 ```
