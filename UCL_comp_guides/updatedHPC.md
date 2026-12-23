@@ -22,7 +22,7 @@ HPC is not always the answer. Before requesting access, it's worth being clear o
 
 ## Which system?
 
-- Please change! CS HPC fits every use case here!
+- Please change or remove, as CS HPC fits every use case.
 
 ```mermaid
 flowchart TD
